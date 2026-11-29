@@ -2,15 +2,15 @@
 
 A music visualizer that runs in the browser and looks like the glowing vacuum fluorescent display (VFD) on an old hi-fi. It listens to your microphone, another browser tab, a music file or its own built-in beat, and draws the sound as a 32-band spectrum on a segmented screen. When it goes quiet it can switch to a dot-matrix clock.
 
-**[▶ Open the visualizer](https://martinsolent.github.io/New_visualizer/)**
+**[▶ Open the visualizer](https://martinsolent.github.io/VFD-Visualizer/)**
 
-[![The visualizer cycling through its display modes and colours while the demo beat plays](docs/screenshots/demo.gif)](https://martinsolent.github.io/New_visualizer/)
+[![The visualizer cycling through its display modes and colours while the demo beat plays](docs/screenshots/demo.gif)](https://martinsolent.github.io/VFD-Visualizer/)
 
 Everything is in one file, `index.html`. There's nothing to install or build.
 
 ## Running it
 
-The quickest way is the live version on GitHub Pages: <https://martinsolent.github.io/New_visualizer/>. Press **Demo beat** on the right to see it move straight away.
+The quickest way is the live version on GitHub Pages: <https://martinsolent.github.io/VFD-Visualizer/>. Press **Demo beat** on the right to see it move straight away.
 
 To run it locally, download or clone the repo and open `index.html` in a browser.
 
@@ -99,3 +99,7 @@ The demo beat is made entirely with oscillators, filters and a noise buffer, so 
 index.html            the whole app (HTML, CSS and JavaScript)
 docs/screenshots/     images used in this README
 ```
+
+## Licence
+
+MIT licensed, © 2026 Martin Reid. See [LICENSE](LICENSE). You are welcome to reuse and adapt it as long as the copyright and licence notice stay with it.
